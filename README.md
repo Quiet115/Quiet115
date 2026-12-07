@@ -1,31 +1,39 @@
 # Quiet115
 
-I build small Android apps and a few tools for Claude Code. Each app does one job, works without an account, shows no ads, sends no telemetry and keeps your data on your phone.
+I make apps for Android and Windows, and a few tools for Claude Code. The apps have no ads and don't track you, and your files stay on your own devices.
 
-*Hago apps pequeñas para Android y algunas herramientas para Claude Code. Cada app hace una sola cosa, funciona sin cuenta, sin anuncios y sin telemetría, y tus datos se quedan en tu teléfono.*
+*Hago apps para Android y Windows, y algunas herramientas para Claude Code. Las apps no tienen anuncios ni te rastrean, y tus archivos se quedan en tus equipos.*
 
-## Android apps
+## Apps
 
-| App | What it does | Download | License |
+| App | What it does | Runs on | Get it |
 | --- | --- | --- | --- |
-| [QuietRingtones](https://github.com/Quiet115/QuietRingtones) | Sets your ringtone, notification and alarm sounds in one tap, with profiles, trimming, your own audio and custom themes. | [Latest release](https://github.com/Quiet115/QuietRingtones/releases/latest) | MIT |
-| [QuietDLP](https://github.com/Quiet115/QuietDLP) | Open-source video, audio and photo downloader built on yt-dlp and gallery-dl. Share a link to it and the download runs in the background. | [Latest release](https://github.com/Quiet115/QuietDLP/releases/latest) | GPL-3.0 |
-| [QuietCleanUp](https://github.com/Quiet115/QuietCleanUp-releases) | Organizes your screenshots: it reads their text on the device, detects which app each one came from and lets you delete them in groups after you approve. Interface in Spanish. | [Latest release](https://github.com/Quiet115/QuietCleanUp-releases/releases/latest) | |
+| [QuietDLP](https://github.com/Quiet115/QuietDLP)<br>Open source, GPL-3.0 | Share a link to it and the video, audio or photos download in the background. Built on yt-dlp and gallery-dl. | Android | [Download](https://github.com/Quiet115/QuietDLP/releases/latest) |
+| [QuietCloud](https://github.com/Quiet115/QuietCloud-releases)<br>Free up to 4 devices | Send files directly from one of your devices to another. They travel encrypted and are never uploaded to a cloud. | Windows, Android | [Download](https://github.com/Quiet115/QuietCloud-releases/releases/latest) |
+| [QuietRingtones](https://github.com/Quiet115/QuietRingtones)<br>Free | Change your ringtone, notification and alarm sounds in one tap. You can trim your own audio and save sets of sounds as profiles. | Android | [Download](https://github.com/Quiet115/QuietRingtones/releases/latest) |
+| [QuietCleanUp](https://github.com/Quiet115/QuietCleanUp-releases)<br>Free, in Spanish | Sort your screenshots by the app they came from, using the text in them, read on the phone. Delete them in groups once you approve. | Android | [Download](https://github.com/Quiet115/QuietCleanUp-releases/releases/latest) |
+| [QuietPosts](https://github.com/Quiet115/QuietPosts)<br>Free | Go through a large meme collection and publish it to Instagram at a human pace. Instagram does not allow this and can limit or ban your account, so [read the warning](https://github.com/Quiet115/QuietPosts#important-instagram) first. | Windows | [Download](https://github.com/Quiet115/QuietPosts/releases/latest) |
 
-The three apps share one design system.
+## Facturación electrónica en Colombia
+
+Dos herramientas que se usan juntas. Son independientes: no tienen relación con la DIAN ni con Ingesis.
+
+- [QuietRadianes-Extensión](https://github.com/Quiet115/QuietRadianes-Extension) descarga de la DIAN, uno tras otro, los documentos recibidos de tu lista de CUFE.
+- [QuietRadianes](https://github.com/Quiet115/QuietRadianes) envía desde EmpreSis (Ingesis) los eventos RADIAN 030, 032 y 033. Funciona en Windows.
 
 ## Claude Code skills
 
-| Skill | What it does | License |
-| --- | --- | --- |
-| [find-skills-safer](https://github.com/Quiet115/find-skills-safer) | Searches for skills, ranks a shortlist and asks before each download and install, with a review in quarantine. | MIT |
-| [find-repos-safer](https://github.com/Quiet115/find-repos-safer) | Identifies what a GitHub repository is (skill, plugin, MCP server or app) from its metadata, then reviews it in quarantine before anything is installed. | MIT |
-| [skill-auditor](https://github.com/Quiet115/skill-auditor) | Audits skills and plugins before you install them, for security, real benefit and token cost. | MIT |
+All four are MIT licensed.
+
+- [skill-auditor](https://github.com/Quiet115/skill-auditor) checks a skill or plugin before you install it: is it safe, is it useful, and how many tokens does it cost.
+- [find-skills-safer](https://github.com/Quiet115/find-skills-safer) searches for skills and asks you before every download and install.
+- [find-repos-safer](https://github.com/Quiet115/find-repos-safer) tells you what a GitHub repository is, then reviews it in quarantine before anything gets installed.
+- [app-pipeline](https://github.com/Quiet115/app-pipeline) takes an app from idea to release, one phase at a time.
 
 ## Work with me
 
-I build custom Android apps and focused tools, from the first idea to a release people can install. To discuss a project, open an issue or a discussion in any of the repositories above.
+I also build custom apps and small tools, from the first idea to a version people can install. If you have a project in mind, open an issue in any repository above.
 
 ## Support
 
-Everything here is free and will stay free. If you want to support the work, you can donate on [Ko-fi](https://ko-fi.com/quiet115). A star or a bug report helps just as much.
+To report a bug, open an issue in that app's repository. If the apps are useful to you, you can [donate on Ko-fi](https://ko-fi.com/quiet115).
